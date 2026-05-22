@@ -1,0 +1,30 @@
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe.config
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.pdb
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.pdb
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe.config
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\bin\Debug\RotorWiring.pdb
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.csprojResolveAssemblyReference.cache
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.exe
+C:\Users\chais\Desktop\RotorWiring\RotorWiring\obj\Debug\RotorWiring.pdb
+D:\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe.config
+D:\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe
+D:\RotorWiring\RotorWiring\bin\Debug\RotorWiring.pdb
+D:\RotorWiring\RotorWiring\obj\Debug\RotorWiring.csprojResolveAssemblyReference.cache
+D:\RotorWiring\RotorWiring\obj\Debug\RotorWiring.exe
+D:\RotorWiring\RotorWiring\obj\Debug\RotorWiring.pdb
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe.config
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\bin\Debug\RotorWiring.pdb
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\obj\Debug\RotorWiring.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\obj\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\c#\RotorWiring\RotorWiring\obj\Debug\RotorWiring.pdb
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe.config
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\bin\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\bin\Debug\RotorWiring.pdb
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\obj\Debug\RotorWiring.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\obj\Debug\RotorWiring.exe
+C:\Users\Raz\Desktop\פרוייקט 5 דברים גמורים\RotorWiring\RotorWiring\obj\Debug\RotorWiring.pdb
